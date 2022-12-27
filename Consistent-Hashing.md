@@ -5,7 +5,7 @@ Hashing is the process of mapping one piece of data — typically an arbitrary s
 Adding and removing servers
 
 ### Variety of Use Cases
-1. Peer-to-Peer Systems and Distributed Hash Tables ()
+1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
   * 
 ### Features and Properties
