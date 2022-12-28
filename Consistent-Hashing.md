@@ -8,7 +8,10 @@ Problem arises when a server gets crashed or down and we need to re-distribute t
 ### Variety of Use Cases
 1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
-  * 
+  * What we do is form a distributed network in a ring or what I understood is a doubly circular linkedList. Now if we need to add a server in the network suppose after 1st server, only position of first will be affected. Not the rest.
+![Screenshot 2022-12-28 at 10 11 33 AM](https://user-images.githubusercontent.com/62360781/209758569-a9efcb50-dc62-4e8a-af15-ef27c9500e43.png)
+
+
 ### Features and Properties
 
 ### Versions and Improvements
