@@ -10,9 +10,7 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 ### Variety of Use Cases
 1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
-  * What we do is form a distributed network in a ring or what I understood is a doubly circular linkedList. Now if we need to add a server in the network suppose after 1st server, only position of first will be affected. Not the rest.
-
-To locate a server we loop over the ring in clock-wise direction until server is found.
+  * What we do is form a distributed network in a ring or in simple word put all servers in a ring. So whenever we need to add/delete a server we pass its key through a hashing function which will now divide its key with 360 or we can take any other number & where to place the data between servers can be done with binary search.
 
 ![Screenshot 2022-12-28 at 10 11 33 AM](https://user-images.githubusercontent.com/62360781/209758569-a9efcb50-dc62-4e8a-af15-ef27c9500e43.png)
 
@@ -24,6 +22,8 @@ To locate a server we loop over the ring in clock-wise direction until server is
 ### Versions and Improvements
 
 ### Constraints and Limitations
+* Still need to move data too much.
+* Comparatively costlier system than non-distributed system.
 
 ### Outcome
 
