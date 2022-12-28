@@ -11,10 +11,15 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
   * What we do is form a distributed network in a ring or what I understood is a doubly circular linkedList. Now if we need to add a server in the network suppose after 1st server, only position of first will be affected. Not the rest.
+
+To locate a server we loop over the ring in clock-wise direction until server is found.
+
 ![Screenshot 2022-12-28 at 10 11 33 AM](https://user-images.githubusercontent.com/62360781/209758569-a9efcb50-dc62-4e8a-af15-ef27c9500e43.png)
 
 
 ### Features and Properties
+* It saves a lot of computation and cost as redistribution of data again and again will make our process slow.
+* As not all the keys need to be re-distributed, less number of servers get affected when a server goes down or new server is added.
 
 ### Versions and Improvements
 
