@@ -1,6 +1,9 @@
 ## What is hashing?
 Hashing is the process of mapping one piece of data — typically an arbitrary size object to another piece of data of fixed size, typically an integer, known as hash code or simply hash.
 
+## What is consistent-hashing?
+Consistent hashing is an efficient way to distribute data across the servers. In this we form a ring of servers & put data into them following a hashing function algorithm.
+
 ### Problem statement
 A common way to distribute data across the servers is through hashing. In hashing we simply pass the data through a hash function which is nothing but hash key divided by no of servers or collectively called server pools.
 Problem arises when a server gets crashed or down and we need to re-distribute the data according to new hash function. Suppose we had 10 unit of data and 4 servers. So we divide 10 by 4 and distribute data. What if one server goes down and we are left with 3 or what if new servers are added to meet new demands ?. Then we need to recalculate and distribute data. This is costly.
