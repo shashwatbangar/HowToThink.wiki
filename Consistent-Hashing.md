@@ -20,6 +20,7 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 * As not all the keys need to be re-distributed, less number of servers get affected when a server goes down or new server is added.
 
 ### Versions and Improvements
+* Versions: N/A
 
 ### Constraints and Limitations
 * Still need to move data too much.
