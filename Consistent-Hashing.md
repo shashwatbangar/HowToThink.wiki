@@ -26,8 +26,9 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 * Versions: N/A
 
 ### Constraints and Limitations
+* Uneven distribution of data.
 * Still need to move data too much.
-* Comparatively costlier system than non-distributed system.
+* Comparatively costlier & slower system compared to non-distributed system.
 
 ### Outcome
 Better knowledge about how to structure, distribute or retrieve data at the large scale
