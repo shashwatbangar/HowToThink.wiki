@@ -1,5 +1,5 @@
 ## What is hashing?
-Hashing is the process of mapping one piece of data — typically an arbitrary size object to another piece of data of fixed size, typically an integer, known as hash code or simply hash.
+Hashing technique is used to distribute the data evenly across a system. Hashing assigns all the elements a unique key. The hash table uses this key to access the data in the list. Hash table stores the data in a key-value pair.
 
 ## What is consistent-hashing?
 Consistent hashing is an efficient way to distribute data across the servers. In this we form a ring of servers & put data into them following a hashing function algorithm.
