@@ -30,6 +30,7 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 * Comparatively costlier system than non-distributed system.
 
 ### Outcome
+Better knowledge about how to structure, distribute or retrieve data at the large scale
 
 ### References
 * https://medium.com/system-design-blog/consistent-hashing-b9134c8a9062#:~:text=Consistent%20hashing%20solves%20the%20problem,on%20the%20number%20of%20servers.
