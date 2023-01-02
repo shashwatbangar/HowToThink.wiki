@@ -10,6 +10,8 @@ Problem arises when a server gets crashed or down and we need to re-distribute t
 
 With simple hashing, when a new server is added/deleted, almost all the keys need to be remaped.
 
+So the problem statement here is not load balancing, it is adding & removing servers.
+
 ### Variety of Use Cases
 1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
@@ -38,4 +40,5 @@ Better knowledge about how to structure, distribute or retrieve data at the larg
 * https://www.cs.princeton.edu/courses/archive/spr17/cos518/docs/L15-dhts.pdf
 * https://www.youtube.com/watch?v=p6wwj0ozifw
 * https://arpitbhayani.me/blogs/consistent-hashing
+* https://www.youtube.com/watch?v=zaRkONvyGr8
 
