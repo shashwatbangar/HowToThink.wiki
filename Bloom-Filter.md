@@ -1,5 +1,5 @@
 ## Origin & brief introduction
-1. Introduced by Burton Howard in 1970.
+1. Introduced by Burton Howard Bloom in 1970.
 2. Developed for the use case where space matters over definite results.
 3. A bloom filter is a probabilistic data structure that is based on hashing. It is extremely space efficient and is typically used to add elements to a set and test if an element is in a set.
 4. Bloom Filter is a bit array of N bits, where N is the size of the bit array.
