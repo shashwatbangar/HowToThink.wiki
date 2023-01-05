@@ -37,6 +37,7 @@ Searching for an/some element/elements in a dataset.
 ## Constraints and Limitations
 1. No definite results.
 2. Hash collisions.
+3. Practically can only be used to query data. This limits a data structure as in other data structures we can add, update & delete.
 
 ## Tradeoff
 In order to save space, we trade off false positive rate.
