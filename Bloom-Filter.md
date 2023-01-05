@@ -20,10 +20,10 @@ Searching for an/some element/elements in a dataset.
 ### 3. Used by browsers
 * to detect malicious URLs.
 
-### Used by apps like Facebook
+### 4. Used by apps like Facebook
 * to show your favourites.
 
-### Used in password testing
+### 5. Used in password testing
 * to check if a password is strong or not by passing through bloom filter
 * check if password contains numerics, special characters etc etc
 
