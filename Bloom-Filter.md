@@ -13,7 +13,7 @@ Searching for an/some element/elements in a dataset.
 ### 1. Used in noSql databases
 * to reduce disk read for keys that don't exist.
 
-### 2. Used by CDN 
+### 2. Used by CDN (Content delivery network)
 * to prevent caching one hit wonders
 * these are pages that are only requested once.
 
