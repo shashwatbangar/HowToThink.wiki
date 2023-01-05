@@ -35,8 +35,8 @@ Searching for an/some element/elements in a dataset.
 4. Cannot delete an item from this data structure.
 
 ## Constraints and Limitations
-1. Lot of assumptions due to probabilistic results.
-
+1. No definite results.
+2. Hash collisions.
 
 ## Tradeoff
 In order to save space, we trade off false positive rate.
