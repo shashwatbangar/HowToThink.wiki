@@ -53,3 +53,5 @@ https://www.youtube.com/watch?v=V3pzxngeLqw
 https://redis.com/blog/bloom-filter/
 
 https://www.youtube.com/watch?v=bgzUdBVr5tE
+
+[Space/Time Trade-offs in Hash Coding with Allowable Errors](https://github.com/shashwatbangar/HowToThink/files/10357251/BloomFilter.pdf)
