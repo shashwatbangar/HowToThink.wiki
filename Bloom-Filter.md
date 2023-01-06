@@ -2,9 +2,9 @@
 1. Introduced by Burton Howard Bloom in 1970 through a research paper - "Space/Time tradeoff in Hash Coding with Allowable Errors".
 * Burton H Bloom attended MIT in 1963 to at least 1965 and studied topics in AI and numerical methods. He is an MIT Mathematics Graduate alumnus (class of 1966), but did not complete a degree by 1966 he had moved to the Computer Corporation of America in Cambridge, MA. By 1969, Burton Bloom was employed by the Computer Usage Company in Newton Upper Falls, MA, with work in the field of databases Here he developed and published the famous data structure that later became coined the "Bloom Filter".
 
-2. Developed for the use case where space matters over definite results.
-3. A bloom filter is a probabilistic data structure that is based on hashing. It is extremely space efficient and is typically used to add elements to a set and test if an element is in a set.
-4. Bloom Filter is a bit array of N bits, where N is the size of the bit array.
+2. A bloom filter is a probabilistic data structure that is based on hashing. It is extremely space efficient and is typically used to add elements to a set and test if an element is in a set.
+
+3. Bloom Filter is a bit array of N bits, where N is the size of the bit array.
 
 
 ## Problem statement
