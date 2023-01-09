@@ -1,3 +1,6 @@
+## Brief introduction
+Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leighton, Rina Pinagrahy, Matthew Levine & Daniel Lewin. 
+
 ## What is hashing?
 Hashing technique is used to distribute the data evenly across a system. Hashing assigns all the elements a unique key. The hash table uses this key to access the data in the list. Hash table stores the data in a key-value pair.
 
