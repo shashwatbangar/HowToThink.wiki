@@ -36,6 +36,7 @@ So the problem statement here is not load balancing, it is adding & removing ser
 Better knowledge about how to structure, distribute or retrieve data at the large scale
 
 ### References
+* [Consistent Hashing](https://github.com/shashwatbangar/HowToThink/files/10373501/consistent.hashing.pdf)
 * https://medium.com/system-design-blog/consistent-hashing-b9134c8a9062#:~:text=Consistent%20hashing%20solves%20the%20problem,on%20the%20number%20of%20servers.
 * https://www.cs.princeton.edu/courses/archive/spr17/cos518/docs/L15-dhts.pdf
 * https://www.youtube.com/watch?v=p6wwj0ozifw
