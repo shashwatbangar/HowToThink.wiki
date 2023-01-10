@@ -8,8 +8,8 @@ Hashing technique is used to distribute the data evenly across a system. Hashing
 Consistent Hashing is a distributed hashing scheme that operates independently of the number of servers or objects in a distributed hash table by assigning them a position on an abstract circle, or hash ring. This allows servers and objects to scale without affecting the overall system.
 
 ### Problem statement
-A common way to distribute data across the servers is through hashing. In hashing we simply pass the data through a hash function which is nothing but hash key divided by no of servers or collectively called server pools.
-Problem arises when a server gets crashed or down and we need to re-distribute the data according to new hash function. Suppose we had 10 unit of data and 4 servers. So we divide 10 by 4 and distribute data. What if one server goes down and we are left with 3 or what if new servers are added to meet new demands ?. Then we need to recalculate and distribute data. This is costly.
+Distributing and re-distributing data across the servers.
+During the phase of collision detection and correction in 1995, this problem was also getting solved in backend. As the internet usage was increasing at rapid rate, more and more load was on servers. To deal with this they were using "Proxy Caches" that is cache all the hot web pages, frequently requested. But this was useful if all user share same likes.
 
 With simple hashing, when a new server is added/deleted, almost all the keys need to be remaped.
 
