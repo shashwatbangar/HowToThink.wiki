@@ -16,6 +16,13 @@ With simple hashing, when a new server is added/deleted, almost all the keys nee
 
 So the problem statement here is not load balancing, it is adding & removing servers.
 
+## Origin
+
+David Karger was researching on distributed systems in 1994. We had multiple servers and each server has a cache, keeping same data on all cache was not efficient use, so different data was kept on all caches for increasing efficiency and reducing connection to databases. This gave birth to new problem. When we keep different data in all caches and a web  page is requested by multiple clients, there are multiple caches, if data is not found in one cache , it is redirected to another cache if this keeps missing and redirecting to different caches and data is not found in any of these this is a very expensive operation. 
+
+
+To solve this problem consistent hashing was introduced . 
+
 ### Variety of Use Cases
 1. Peer-to-Peer Systems and Distributed Hash Tables
   * A peer-to-peer or distributed system architecture is a decentralised control architecture with multiple nodes where each nodes can be considered as a system.
@@ -37,6 +44,7 @@ So the problem statement here is not load balancing, it is adding & removing ser
 * Comparatively costlier & slower system compared to non-distributed system.
 
 ### Outcome
+When a user requests a page, it goes through a hash function which tells that the data is present on x server.
 Better knowledge about how to structure, distribute or retrieve data at the large scale
 
 ### References
