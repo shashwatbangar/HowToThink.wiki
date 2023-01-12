@@ -2,7 +2,7 @@
 Edit distance is a way of quantifying how different two strings are from one another by counting the minimum number of operations required to transform one string into the other.
 
 ## Problem statement
-Whenever user searches something on internet, happens there are spelling errors
+Whenever user searches something on internet, happens there are spelling errors or grammatical mistakes which can affect search results and overall user experience.
 
 ## Origin
 ## Journey
