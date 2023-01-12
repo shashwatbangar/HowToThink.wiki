@@ -9,6 +9,18 @@ Whenever user searches something on internet, happens there are spelling errors
 ## Types
 ## Properties
 ## Use cases
+#### Molecular Biology
+
+Used to compute a distance between DNA sequences (strings over {A,C,G,T}, or protein sequences (over an alphabet of 20 amino acids), for various purposes
+
+#### Spelling Correction
+
+If a text contains a word, w, that is not in the dictionary, a `close' word, i.e. one with a small edit distance to w, may be suggested as a correction.
+
+#### Auto-complete
+
+If a text contains a word which is almost close to a complete word, this technique can be used to automatically suggest the user that word.
+
 ## Constraints & limitations
 ## Outcome
 
