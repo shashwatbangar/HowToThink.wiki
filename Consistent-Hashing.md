@@ -12,9 +12,7 @@ Consistent hashing is required to minimize the amount of work needed in the clus
 
 During the phase of collision detection and correction in 1995, this problem was also getting solved in backend. As the internet usage was increasing at rapid rate, more and more load was on servers. To deal with this they were using "Proxy Caches" that is cache all the hot web pages, frequently requested. But this was useful if all user share same likes. As more users gets added, they share different interests and caching all the requests simultaneously was a pain. So " Radhika Malpani" tried solving this by making group of caches function as one. When a user requests a page, send it to a cache, if page found on this, return to user else send to other caches.
 
-With simple hashing, when a new server is added/deleted, almost all the keys need to be remapped.
-
-So the problem statement here is not load balancing, it is adding & removing servers.
+ So the problem is with simple hashing, when a new server is added/deleted, almost all the keys need to be remapped.
 
 ## Origin
 
