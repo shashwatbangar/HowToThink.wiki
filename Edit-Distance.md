@@ -1,20 +1,12 @@
-## Origin & brief introduction
-
-
+## Definition
 ## Problem statement
-
-
-## Variety of Use Cases
-
-
-## Features and Properties
-
-
-## Constraints and Limitations
-
-
-## Tradeoff
-
+## Origin
+## Journey
+## Types
+## Properties
+## Use cases
+## Constraints & limitations
+## Outcome
 
 ## References
 https://en.wikipedia.org/wiki/Edit_distance
