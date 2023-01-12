@@ -5,7 +5,7 @@ Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leight
 Hashing technique is used to distribute the data evenly across a system. Hashing assigns all the elements a unique key. The hash table uses this key to access the data in the list. Hash table stores the data in a key-value pair.
 
 ## What is consistent-hashing?
-Consistent hashing a technique of uniform data distribution in a distributed system in a fault tolerant fashion.
+Consistent hashing a technique of uniform data distribution in a distributed system with a fault tolerant fashion.
 
 ### Problem statement
 Consistent hashing is required to minimize the amount of work needed in the cluster whenever there is a ring change
