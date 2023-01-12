@@ -6,7 +6,7 @@ Whenever user searches something on internet, happens there are spelling errors 
 
 ## Origin
 ## Journey
-## Types
+### Types
 
 N/A
 
