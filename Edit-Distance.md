@@ -7,6 +7,9 @@ Whenever user searches something on internet, happens there are spelling errors
 ## Origin
 ## Journey
 ## Types
+
+N/A
+
 ## Properties
 ## Use cases
 #### Molecular Biology
