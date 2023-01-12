@@ -25,6 +25,10 @@ If a text contains a word, w, that is not in the dictionary, a `close' word, i.e
 If a text contains a word which is almost close to a complete word, this technique can be used to automatically suggest the user that word.
 
 ## Constraints & limitations
+A general time complexity of finding an edit distance is O(n^2)
+
+The corrected results or suggestion using this technique are not always correct
+
 ## Outcome
 
 ## References
