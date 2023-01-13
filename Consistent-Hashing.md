@@ -5,9 +5,9 @@ Consistent hashing a technique of uniform data distribution in a distributed sys
 Scaling up & down a distributed system requires a lot of computation as all the data is needed to be re-distributed among the servers.
 
 ### Origin
-Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leighton, Rina Pinagrahy, Matthew Levine & Daniel Lewin. 
+* Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leighton, Rina Pinagrahy, Matthew Levine & Daniel Lewin. 
 
-David Karger was researching on distributed systems in 1994. We had multiple servers and each server has a cache, keeping same data on all cache was not efficient use, so different data was kept on all caches for increasing efficiency and reducing connection to databases. This gave birth to new problem. When we keep different data in all caches and a web  page is requested by multiple clients, there are multiple caches, if data is not found in one cache , it is redirected to another cache if this keeps missing and redirecting to different caches and data is not found in any of these this is a very expensive operation. 
+* David Karger was researching on distributed systems in 1994. We had multiple servers and each server has a cache, keeping same data on all cache was not efficient use, so different data was kept on all caches for increasing efficiency and reducing connection to databases. This gave birth to new problem. When we keep different data in all caches and a web  page is requested by multiple clients, there are multiple caches, if data is not found in one cache , it is redirected to another cache if this keeps missing and redirecting to different caches and data is not found in any of these this is a very expensive operation. 
 
 
 To solve this problem consistent hashing was introduced . 
@@ -32,8 +32,8 @@ To solve this problem consistent hashing was introduced .
 * Need to maintain a separate hash-table which also takes space.
 
 ### Outcome
-When a user requests a page, it goes through a hash function which tells that the data is present on x server.
-Better knowledge about how to structure, distribute or retrieve data at the large scale
+* When a user requests a page, it goes through a hash function which tells that the data is present on x server.
+* Better knowledge about how to structure, distribute or retrieve data at the large scale
 
 ### References
 * [Consistent Hashing](https://github.com/shashwatbangar/HowToThink/files/10373501/consistent.hashing.pdf)
