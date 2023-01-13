@@ -28,9 +28,8 @@ To solve this problem consistent hashing was introduced .
 * Versions: N/A
 
 ### Constraints and Limitations
-* Uneven distribution of data.
-* Still need to move data too much.
-* Comparatively costlier & slower system compared to non-distributed system.
+* Still not equal data distribution
+* Need to maintain a separate hash-table which also takes space.
 
 ### Outcome
 When a user requests a page, it goes through a hash function which tells that the data is present on x server.
