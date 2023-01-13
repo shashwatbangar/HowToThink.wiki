@@ -33,6 +33,7 @@ A general time complexity of finding an edit distance is O(n^2)
 The corrected results or suggestion using this technique are not always correct
 
 ## Outcome
+This concept is useful & can be used in our apps too. Like if a user is searching through thousands of saved mappings in a system, we can suggest him a mapping name based on auto-complete.
 
 ## References
 [Levenshtein Distance 1966](https://github.com/shashwatbangar/HowToThink/files/10401055/Levenshtein1966a.pdf)
