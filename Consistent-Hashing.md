@@ -1,13 +1,11 @@
-## Brief introduction
-Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leighton, Rina Pinagrahy, Matthew Levine & Daniel Lewin. 
-
-## Definition
+### Definition
 Consistent hashing a technique of uniform data distribution in a distributed system with a fault tolerant fashion.
 
 ### Problem statement
 Scaling up & down a distributed system requires a lot of computation as all the data is needed to be re-distributed among the servers.
 
-## Origin
+### Origin
+Introduced in 1997 in an academic paper by David Karger, Eric Lehman, Tom Leighton, Rina Pinagrahy, Matthew Levine & Daniel Lewin. 
 
 David Karger was researching on distributed systems in 1994. We had multiple servers and each server has a cache, keeping same data on all cache was not efficient use, so different data was kept on all caches for increasing efficiency and reducing connection to databases. This gave birth to new problem. When we keep different data in all caches and a web  page is requested by multiple clients, there are multiple caches, if data is not found in one cache , it is redirected to another cache if this keeps missing and redirecting to different caches and data is not found in any of these this is a very expensive operation. 
 
