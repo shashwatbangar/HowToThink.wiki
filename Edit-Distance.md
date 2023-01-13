@@ -5,7 +5,7 @@ Edit distance is a way of quantifying how different two strings are from one ano
 Whenever user searches something on internet, happens there are spelling errors or grammatical mistakes which can affect search results and overall user experience.
 
 ## Origin
-Vladimir Levenshtein was a Russian Scientist?researcher who introduced concept of Edit Distance or Levenshtein Distance on 2nd January 1965 (Russian). On 4th of January its English translated version was published for which he received IEEE Richard W. Hamming Medal.
+Vladimir Levenshtein was a Russian Scientist who introduced concept of Edit Distance or Levenshtein Distance on 2nd January 1965 (Russian). On 4th of January its English translated version was published for which he received IEEE Richard W. Hamming Medal.
 
 The IEEE Richard W. Hamming Medal is presented annually to up to three persons, for outstanding achievements in information sciences, information systems and information technology.
 
