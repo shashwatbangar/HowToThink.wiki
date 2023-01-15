@@ -5,7 +5,7 @@ A Linked List is a linear collection of data elements whose order is not given b
 
 
 ## Origin
-Linked List concept was introduced by Hans Peter in 1955 and later in 1956 Herbert Simon, Alan Newell, and Cliff Shaw practically implemented it at RAND corporation. 
+Linked List concept was introduced by Hans Peter in 1955 and later in 1956 Herbert Simon, Alan Newell, and Cliff Shaw practically implemented it at RAND corporation. Its original purpose was as a core data structure in their IPL language for Artificial Intelligence.
 
 ## Journey
 
