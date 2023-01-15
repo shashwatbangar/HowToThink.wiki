@@ -9,6 +9,8 @@ Linked List concept was introduced by Hans Peter in 1955 and later in 1956 Herbe
 
 Information Processing Language or IPL is a symbol & list manipulating language implemented on IBM 650, 704 & 709.
 
+Problem revolves around a program whose storage requirements cannot be specified in advance. The relationship between elements of data are reconstructed during the program's operation. New associations must be represented and old ones must be deleted. The problem solving procedure will be modified frequently as program is developed and tested.
+
 ## Journey
 
 
