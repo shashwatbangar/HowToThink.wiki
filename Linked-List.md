@@ -23,7 +23,7 @@ Information Processing Language or IPL is a symbol & list manipulating language 
 * Reverse Traversing: In a singly linked list reverse traversing is not possible, but in the case of a doubly-linked list.
 
 ## Outcome
-
+Better knowledge of dynamic memory allocation.
 
 ## References
 [InformationProcessingLanguage](https://github.com/shashwatbangar/HowToThink/files/10426952/InformationProcessingLanguage.pdf)
