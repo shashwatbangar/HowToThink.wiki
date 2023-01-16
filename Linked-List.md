@@ -12,17 +12,21 @@ Linked List concept was introduced by Hans Peter in 1955 and later in 1956 Herbe
 Information Processing Language or IPL is a symbol & list manipulating language implemented on IBM 650, 704 & 709.
 
 
-
-## Journey
-
-
 ## Use cases
+* Trees graphs are implemented using linkedList.
+* Previous and next page in a web browser – We can access the previous and next URL searched in a web browser by pressing the back and next buttons since they are linked as a linked list.
+* Music Player – Songs in the music player are linked to the previous and next songs. So you can play songs either from starting or ending of the list.
 
 ## Constraints & limitations
+* Memory usage: More memory is required in the linked list as compared to an array. Because in a linked list, a pointer is also required to store the address of the next element and it requires extra memory for itself.
+* Traversal: In a Linked list traversal is more time-consuming as compared to an array. Direct access to an element is not possible in a linked list as in an array by index.
+* Reverse Traversing: In a singly linked list reverse traversing is not possible, but in the case of a doubly-linked list.
 
 ## Outcome
 
 
 ## References
+[InformationProcessingLanguage](https://github.com/shashwatbangar/HowToThink/files/10426952/InformationProcessingLanguage.pdf)
+
 
 
