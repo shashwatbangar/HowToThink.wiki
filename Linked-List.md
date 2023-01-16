@@ -15,7 +15,7 @@ Information Processing Language or IPL is a symbol & list manipulating language 
 
 
 ## Use cases
-* Trees graphs are implemented using linkedList.
+* Trees/Graphs: The underlying concept behind Trees & Graphs are Linked-Lists.
 * Previous and next page in a web browser – We can access the previous and next URL searched in a web browser by pressing the back and next buttons since they are linked as a linked list.
 * Music Player – Songs in the music player are linked to the previous and next songs. So you can play songs either from starting or ending of the list.
 
