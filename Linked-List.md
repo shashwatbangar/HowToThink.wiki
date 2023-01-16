@@ -7,7 +7,7 @@ When we need to store continuous elements (5,4,3,2,1) but we only have smaller s
 Problem revolves around a program whose storage requirements cannot be specified in advance. The relationship between elements of data are reconstructed during the program's operation. New associations must be represented and old ones must be deleted. The problem solving procedure will be modified frequently as program is developed and tested.
 
 ## Origin
-When Hans Peter faced the same problem, he introduced concept of Linked List in 1955.
+When Hans Peter faced the same problem of unable to store data continuously in memory, he introduced concept of Linked List in 1955.
 
 Later when Alan Newell and team were working with IPL in IBM corporation, they faced the same issue. The relationship between data needed to be re-constructed again and again and using Array for that was making it complex. So in 1956 Herbert Simon, Alan Newell, and Cliff Shaw practically implemented Linked-List at RAND corporation. Its original purpose was as a core data structure in their IPL language for Artificial Intelligence.
 
