@@ -27,6 +27,7 @@ Better knowledge of dynamic memory allocation.
 
 ## References
 [InformationProcessingLanguage](https://github.com/shashwatbangar/HowToThink/files/10426952/InformationProcessingLanguage.pdf)
+https://www.geeksforgeeks.org/advantages-and-disadvantages-of-linked-list/
 
 
 
