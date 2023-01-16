@@ -24,6 +24,8 @@ Information Processing Language or IPL is a symbol & list manipulating language 
 
 ## Outcome
 Better knowledge of dynamic memory allocation.
+How to efficiently use memory.
+Scalability of a data structure.
 
 ## References
 [InformationProcessingLanguage](https://github.com/shashwatbangar/HowToThink/files/10426952/InformationProcessingLanguage.pdf)
