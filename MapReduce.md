@@ -14,8 +14,9 @@ MapReduce came into existence when Dean & Ghemawat & other fellow Googlers were 
 * Large Scale indexing: When we query something on internet, we get some results in return which are most relevant to our query. In background, the backend system understands the queries and out of thousands of related web pages stored in database, MapReduce helps to find most relevant search results.
 
 ### Features and Properties
-* It saves a lot of computation and cost as redistribution of data again and again will make our process slow.
-* As not all the keys need to be re-distributed, less number of servers get affected when a server goes down or new server is added.
+* Highly scalable.
+* Faster processing of data.
+* Faster processing of data.
 
 ### Versions and Improvements
 * The first version of MapReduce library was written in February 2003. Later in August of 2003, significant enhancements were made including locality optimization, dynamic load balancing of task execution across worker machines, etc.
